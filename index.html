@@ -724,6 +724,38 @@ h2.section::before {
   .top { padding: 12px 0; }
   .brand-sub { flex-basis: auto; margin-inline-start: auto; font-size: 12.5px; }
 }
+
+/* ---------- لينك طلاب النخبة في الترويسة ---------- */
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 38px;
+  margin-inline-start: auto;
+  padding: 6px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--navy);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: var(--shadow-sm);
+  transition: border-color .15s ease, color .15s ease, transform .15s ease;
+}
+
+.nav-link:hover, .nav-link:focus-visible {
+  border-color: var(--navy);
+  color: var(--navy);
+  transform: translateY(-1px);
+  outline: none;
+}
+
+.nav-link svg { width: 15px; height: 15px; flex: 0 0 auto; color: #0ea5e9; }
+
+@media (min-width: 768px) {
+  .nav-link { margin-inline-start: 12px; }
+}
 </style>
 </head>
 <body>
@@ -734,6 +766,17 @@ h2.section::before {
       <span class="brand-name">Mr / Sayed</span>
       <span class="brand-ar">السيد علاء أحمد</span>
     </span>
+    <a class="nav-link" href="elite.html" aria-label="طلاب النخبة — لوحة الشرف">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M8 4h8v5a4 4 0 0 1-8 0z"></path>
+        <path d="M8 5H5.5a2.5 2.5 0 0 0 0 5H8"></path>
+        <path d="M16 5h2.5a2.5 2.5 0 0 1 0 5H16"></path>
+        <path d="M12 13v4"></path>
+        <path d="M8.5 20h7"></path>
+        <path d="M10 17h4l.6 3H9.4z"></path>
+      </svg>
+      طلاب النخبة
+    </a>
     <span class="brand-sub">برمجة وذكاء اصطناعي — الصف الأول بكالوريا</span>
   </div>
 </header>
